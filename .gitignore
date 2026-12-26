@@ -1,0 +1,20 @@
+node_modules/
+*.log
+*.tmp
+*.bak*
+*.cache/
+.cache/
+tests/runtime/
+data/
+logs/
+workspace/
+__pycache__/
+*.pyc
+.venv/
+venv/
+# 凭据类，永不入库
+*.env
+*.key
+*token*
+*cookie*
+*.pem

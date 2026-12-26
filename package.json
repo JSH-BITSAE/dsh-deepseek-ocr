@@ -1,0 +1,48 @@
+{
+  "name": "@jsh-bitsae/dsh-deepseek-ocr",
+  "version": "0.1.0",
+  "description": "DeepSeek OCR tool for DeepSeek Harness: page-by-page text recognition for PDF, Word, PowerPoint and images through the official /v1/tools/ocr API.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "deepseek",
+    "ocr"
+  ],
+  "author": "JSH-BITSAE",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JSH-BITSAE/dsh-deepseek-ocr.git"
+  },
+  "homepage": "https://github.com/JSH-BITSAE/dsh-deepseek-ocr#readme",
+  "bugs": {
+    "url": "https://github.com/JSH-BITSAE/dsh-deepseek-ocr/issues"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "dsh": {
+    "engines": {
+      "dsh": ">=0.3.0-0"
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

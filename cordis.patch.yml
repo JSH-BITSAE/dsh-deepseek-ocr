@@ -1,0 +1,8 @@
+# DeepSeek OCR bundle patch.
+# Inserts the host-plane row that registers the model-facing `deepseek_ocr` tool.
+# Disable: switch this bundle off in Plugins, or add `- id: deepseek-ocr
+# disabled: true` to the profile's cordis.patch.yml.
+- insert:
+    - id: deepseek-ocr
+      name: '@jsh-bitsae/dsh-deepseek-ocr'
+      config: {}
